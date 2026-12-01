@@ -876,7 +876,6 @@ footer a {
 .institution-mark { display: block; width: 64px; height: 64px; margin-top: 12px; text-decoration: none; }
 .institution-art { display: flex; align-items: center; justify-content: center; position: relative; width: 52px; height: 52px; overflow: hidden; transform: scale(1.23); transform-origin: top left; border-radius: 3px; }
 .institution-art img { display: block; width: 48px; height: 48px; object-fit: contain; }
-.mark-tvg .institution-art { background: #253149; padding: 3px; }
 .mark-mlrg .institution-art { color: #002147; font: 600 18px var(--sans); letter-spacing: -.5px; }
 .mark-college .institution-art, .mark-iee .institution-art, .mark-binn .institution-art { background: white; }
 .mark-college img { position: absolute; height: 48px; width: auto; max-width: none; left: -52px; }
